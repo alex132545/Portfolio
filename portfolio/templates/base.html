@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{page_titre}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>:root{--accent: {{couleur}};}</style>
+</head>
+<body>
+<header class="barre">
+  <a class="logo" href="index.html">{{nom}}</a>
+  <nav>{{contact}}</nav>
+</header>
+<main>
+{{corps}}
+</main>
+<footer>{{nom}} · {{titre_site}}</footer>
+<script>
+document.querySelectorAll('.filtre').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.filtre').forEach(x => x.classList.remove('actif'));
+  b.classList.add('actif');
+  const t = b.dataset.tag;
+  document.querySelectorAll('.carte').forEach(c => {
+    c.style.display = (t === '*' || c.dataset.tags.split(' ').includes(t)) ? '' : 'none';
+  });
+}));
+</script>
+</body>
+</html>

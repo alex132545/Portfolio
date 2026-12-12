@@ -1,0 +1,30 @@
+# ============================================================
+#  CONFIGURATION GÉNÉRALE DU PORTFOLIO
+#  Modifie ce fichier pour changer ton identité, ta bio, tes liens.
+# ============================================================
+
+nom: "Alexandre Campos"
+titre: "Ingénieur CFD · Propulsion · Combustion"
+accroche: >
+  Diplômé de Polytech Orléans (énergie, aérospatiale, motorisation) et du M2 phyFA SSA
+  (propulsion spatiale). Je simule des écoulements compressibles, réactifs et des incendies,
+  et je vérifie que les résultats tiennent face à l'expérience.
+recherche: "Je recherche une thèse (CIFRE ou académique) en propulsion, CFD ou combustion."
+
+# Photo de profil (optionnelle) : mets le fichier dans assets/img/ et indique son nom
+photo: ""
+
+contact:
+  email: "alexandrecampos13@outlook.fr"
+  linkedin: ""        # ex: https://www.linkedin.com/in/ton-profil
+  github: ""          # ex: https://github.com/ton-pseudo
+  cv: ""              # ex: assets/CV_Alexandre_Campos.pdf
+
+# Compétences affichées en haut de page (ajoute / retire librement)
+competences:
+  Solveurs: ["Ansys Fluent", "FDS / PyroSim", "Code_Saturne"]
+  Méthodes: ["LES", "Écoulements compressibles", "Diphasique Euler-Euler", "V&V", "Couplage fluide/solide"]
+  Programmation: ["MATLAB", "Python", "C++ (bases)", "LaTeX"]
+
+# Couleur principale du site (code hexadécimal)
+couleur: "#d9480f"
