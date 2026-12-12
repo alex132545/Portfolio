@@ -6,7 +6,7 @@ ordre: 6
 outils: ["Python", "Qt5", "FDS 6.10"]
 tags: ["Incendie", "Développement"]
 image: ""
-brouillon: false
+brouillon: true
 ---
 
 ## Contexte
