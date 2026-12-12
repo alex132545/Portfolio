@@ -28,6 +28,7 @@ J'ai aussi développé l'outillage Python associé :
 - Scripts basés sur `fdsreader` : profils de température de paroi, extraction de coupes, hauteur de couche chaude
 - Interpolation des données expérimentales numérisées sur la grille de calcul, pour calculer la NRMSE
 - Méthode d'alignement des maillages multi-blocs pour le calcul parallèle, et mesure de l'efficacité MPI
+- Développement d'une interface graphique pour FDS sous Linux (pré et post-traitement), intégrée à un lanceur de calculs interne. Code non publié.
 
 [Figure : comparaison calcul / expérience avec bandes d'incertitude, NRMSE par maillage.]
 
